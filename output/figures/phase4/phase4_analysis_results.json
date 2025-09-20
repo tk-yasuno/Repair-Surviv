@@ -1,0 +1,115 @@
+{
+  "analysis_date": "2025-09-20T17:10:58.980318",
+  "data_summary": {
+    "total_records": 58286,
+    "pre_repair_segments": 178,
+    "post_repair_segments": 200
+  },
+  "segmentation_results": {
+    "pre_repair": {
+      "n_segments": 178,
+      "n_units": 178,
+      "event_rate": 0.4606741573033708,
+      "mean_duration": 158.06741573033707,
+      "median_duration": 120.0,
+      "total_observation_time": 28136.0
+    },
+    "post_repair": {
+      "n_segments": 200,
+      "n_units": 200,
+      "event_rate": 1.0,
+      "mean_duration": 315.16,
+      "median_duration": 232.0,
+      "total_observation_time": 63032.0
+    }
+  },
+  "rsf_comparison": {
+    "post_repair_c_index": 0.8484431534423891,
+    "post_repair_oob_score": null,
+    "feature_importance": {
+      "repair_flag": 0.0,
+      "n_records": 0.0,
+      "sensor_pressure_mean": 0.0,
+      "sensor_pressure_std": 0.0,
+      "sensor_pressure_max": 0.0,
+      "sensor_pressure_min": 0.0,
+      "sensor_pressure_trend": 0.0,
+      "sensor_flow_mean": 0.0,
+      "sensor_flow_std": 0.0,
+      "sensor_flow_max": 0.0,
+      "sensor_flow_min": 0.0,
+      "sensor_flow_trend": 0.0,
+      "sensor_temperature_mean": 0.0,
+      "sensor_temperature_std": 0.0,
+      "sensor_temperature_max": 0.0,
+      "sensor_temperature_min": 0.0,
+      "sensor_temperature_trend": 0.0,
+      "sensor_vibration_mean": 0.0,
+      "sensor_vibration_std": 0.0,
+      "sensor_vibration_max": 0.0,
+      "sensor_vibration_min": 0.0,
+      "sensor_vibration_trend": 0.0,
+      "sensor_pressure_degradation_mean": 0.0,
+      "sensor_pressure_degradation_std": 0.0,
+      "sensor_pressure_degradation_max": 0.0,
+      "sensor_pressure_degradation_min": 0.0,
+      "sensor_pressure_degradation_trend": 0.0,
+      "sensor_temperature_degradation_mean": 0.0,
+      "sensor_temperature_degradation_std": 0.0,
+      "sensor_temperature_degradation_max": 0.0,
+      "sensor_temperature_degradation_min": 0.0,
+      "sensor_temperature_degradation_trend": 0.0,
+      "sensor_flow_degradation_mean": 0.0,
+      "sensor_flow_degradation_std": 0.0,
+      "sensor_flow_degradation_max": 0.0,
+      "sensor_flow_degradation_min": 0.0,
+      "sensor_flow_degradation_trend": 0.0,
+      "sensor_vibration_degradation_mean": 0.0,
+      "sensor_vibration_degradation_std": 0.0,
+      "sensor_vibration_degradation_max": 0.0,
+      "sensor_vibration_degradation_min": 0.0,
+      "sensor_vibration_degradation_trend": 0.0,
+      "runtime_hours": 0.0,
+      "total_downtime": 0.0
+    }
+  },
+  "km_comparison": {
+    "basic_stats": {
+      "pre_repair": {
+        "n_samples": 178,
+        "event_rate": 0.4606741573033708,
+        "mean_duration": 158.06741573033707,
+        "median_duration": 120.0
+      },
+      "post_repair": {
+        "n_samples": 200,
+        "event_rate": 1.0,
+        "mean_duration": 315.16,
+        "median_duration": 232.0
+      }
+    },
+    "median_survival": {
+      "pre_repair": 232.0,
+      "post_repair": 232.0,
+      "improvement": 0.0
+    },
+    "logrank_test": {
+      "p_value": 0.5216327502087857,
+      "test_statistic": 0.41066385652828685,
+      "is_significant": "False",
+      "interpretation": "統計的に有意な差なし"
+    },
+    "hazard_ratio": {
+      "hazard_ratio": 2.170731707317073,
+      "pre_event_rate": 0.4606741573033708,
+      "post_event_rate": 1.0,
+      "interpretation": "リスク増加"
+    }
+  },
+  "repair_effectiveness": {
+    "effectiveness_score": 1.562264150943396,
+    "failure_improvement": 0,
+    "duration_improvement": 5.2075471698113205,
+    "interpretation": "High effectiveness"
+  }
+}

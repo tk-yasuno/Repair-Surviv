@@ -1,0 +1,613 @@
+{
+  "analysis_metadata": {
+    "timestamp": "2025-09-20T18:14:09.286053",
+    "total_sensors": 10,
+    "significant_sensors": 2,
+    "analysis_method": "repair_aware_individual_analysis"
+  },
+  "individual_results": {
+    "sensor_10": {
+      "sensor_name": "sensor_10",
+      "sensor_number": "10",
+      "data_summary": {
+        "total_samples": 1567,
+        "pre_repair_segments": 7250,
+        "post_repair_segments": 7372,
+        "repair_events": 148
+      },
+      "sensor_statistics": {
+        "mean": 69.49909336311424,
+        "std": 3.4589918369285066,
+        "min": 59.4,
+        "max": 77.9,
+        "skewness": -0.06325975682460032,
+        "kurtosis": -0.276637259918985
+      },
+      "repair_effectiveness": {
+        "pre_repair_mean": 69.36472288275861,
+        "post_repair_mean": 69.51618240640259,
+        "mean_difference": 0.15145952364397886,
+        "percent_change": 0.21835238050323968,
+        "statistical_tests": {
+          "t_test": {
+            "statistic": -2.655645044864095,
+            "p_value": 0.007924280973715229
+          },
+          "mann_whitney": {
+            "statistic": 26009015.0,
+            "p_value": 0.005115749904692901
+          },
+          "cohens_d": -0.04393012165822323
+        },
+        "significance": "significant"
+      },
+      "failure_analysis": {
+        "pre_repair_failure_rate": 0.0686896551724138,
+        "post_repair_failure_rate": 0.06809549647314161,
+        "failure_rate_change": -0.0005941586992721792,
+        "relative_risk": 0.9913500992575838
+      },
+      "anomaly_detection": {
+        "total_outliers": 6,
+        "outlier_rate": 0.0038289725590299937,
+        "q1": 67.38335000000001,
+        "q3": 72.25555,
+        "iqr": 4.872199999999992,
+        "lower_bound": 60.07505000000002,
+        "upper_bound": 79.56384999999999
+      }
+    },
+    "sensor_17": {
+      "sensor_name": "sensor_17",
+      "sensor_number": "17",
+      "data_summary": {
+        "total_samples": 1567,
+        "pre_repair_segments": 7250,
+        "post_repair_segments": 7372,
+        "repair_events": 148
+      },
+      "sensor_statistics": {
+        "mean": 252.92614620293554,
+        "std": 283.35694711621437,
+        "min": 0.0,
+        "max": 2005.8744,
+        "skewness": 4.220472989813207,
+        "kurtosis": 18.82423225145688
+      },
+      "repair_effectiveness": {
+        "pre_repair_mean": 258.1477592275862,
+        "post_repair_mean": 251.69679093868695,
+        "mean_difference": -6.450968288899276,
+        "percent_change": -2.4989441350184345,
+        "statistical_tests": {
+          "t_test": {
+            "statistic": 1.3726250791068833,
+            "p_value": 0.16989004739574812
+          },
+          "mann_whitney": {
+            "statistic": 27047604.5,
+            "p_value": 0.2040935036553193
+          },
+          "cohens_d": 0.022710575509079085
+        },
+        "significance": "not_significant"
+      },
+      "failure_analysis": {
+        "pre_repair_failure_rate": 0.0686896551724138,
+        "post_repair_failure_rate": 0.06809549647314161,
+        "failure_rate_change": -0.0005941586992721792,
+        "relative_risk": 0.9913500992575838
+      },
+      "anomaly_detection": {
+        "total_outliers": 73,
+        "outlier_rate": 0.04658583280153159,
+        "q1": 130.26319999999998,
+        "q3": 273.86514999999997,
+        "iqr": 143.60195,
+        "lower_bound": -85.139725,
+        "upper_bound": 489.26807499999995
+      }
+    },
+    "sensor_19": {
+      "sensor_name": "sensor_19",
+      "sensor_number": "19",
+      "data_summary": {
+        "total_samples": 1567,
+        "pre_repair_segments": 7250,
+        "post_repair_segments": 7372,
+        "repair_events": 148
+      },
+      "sensor_statistics": {
+        "mean": 555.1965539246969,
+        "std": 574.456703439039,
+        "min": 0.0,
+        "max": 4170.0,
+        "skewness": 3.992377807126435,
+        "kurtosis": 17.320647687832
+      },
+      "repair_effectiveness": {
+        "pre_repair_mean": 566.1755862068966,
+        "post_repair_mean": 552.9981009224091,
+        "mean_difference": -13.177485284487489,
+        "percent_change": -2.3274555818929397,
+        "statistical_tests": {
+          "t_test": {
+            "statistic": 1.3817541624196534,
+            "p_value": 0.16706836295926697
+          },
+          "mann_whitney": {
+            "statistic": 27058120.5,
+            "p_value": 0.18979565137081356
+          },
+          "cohens_d": 0.02286085202687442
+        },
+        "significance": "not_significant"
+      },
+      "failure_analysis": {
+        "pre_repair_failure_rate": 0.0686896551724138,
+        "post_repair_failure_rate": 0.06809549647314161,
+        "failure_rate_change": -0.0005941586992721792,
+        "relative_risk": 0.9913500992575838
+      },
+      "anomaly_detection": {
+        "total_outliers": 72,
+        "outlier_rate": 0.04594767070835992,
+        "q1": 295.0,
+        "q3": 624.5,
+        "iqr": 329.5,
+        "lower_bound": -199.25,
+        "upper_bound": 1118.75
+      }
+    },
+    "sensor_09": {
+      "sensor_name": "sensor_09",
+      "sensor_number": "09",
+      "data_summary": {
+        "total_samples": 1567,
+        "pre_repair_segments": 7250,
+        "post_repair_segments": 7372,
+        "repair_events": 148
+      },
+      "sensor_statistics": {
+        "mean": 9.364514231014676,
+        "std": 34.34826559298189,
+        "min": 0.0,
+        "max": 400.0,
+        "skewness": 8.657674781843426,
+        "kurtosis": 82.95500558614985
+      },
+      "repair_effectiveness": {
+        "pre_repair_mean": 9.723277337931034,
+        "post_repair_mean": 9.0112290423223,
+        "mean_difference": -0.7120482956087333,
+        "percent_change": -7.323130574821662,
+        "statistical_tests": {
+          "t_test": {
+            "statistic": 1.2525519776909981,
+            "p_value": 0.2103890101393952
+          },
+          "mann_whitney": {
+            "statistic": 26818274.0,
+            "p_value": 0.7103677336240433
+          },
+          "cohens_d": 0.020730763938857023
+        },
+        "significance": "not_significant"
+      },
+      "failure_analysis": {
+        "pre_repair_failure_rate": 0.0686896551724138,
+        "post_repair_failure_rate": 0.06809549647314161,
+        "failure_rate_change": -0.0005941586992721792,
+        "relative_risk": 0.9913500992575838
+      },
+      "anomaly_detection": {
+        "total_outliers": 64,
+        "outlier_rate": 0.0408423739629866,
+        "q1": 3.495,
+        "q3": 5.822150000000001,
+        "iqr": 2.3271500000000005,
+        "lower_bound": 0.004274999999999363,
+        "upper_bound": 9.312875000000002
+      }
+    },
+    "sensor_11": {
+      "sensor_name": "sensor_11",
+      "sensor_number": "11",
+      "data_summary": {
+        "total_samples": 1567,
+        "pre_repair_segments": 7250,
+        "post_repair_segments": 7372,
+        "repair_events": 148
+      },
+      "sensor_statistics": {
+        "mean": 7.5072051052967455,
+        "std": 34.53614574560762,
+        "min": 0.0,
+        "max": 400.0,
+        "skewness": 8.690662307989122,
+        "kurtosis": 83.0951643135025
+      },
+      "repair_effectiveness": {
+        "pre_repair_mean": 7.846201172413794,
+        "post_repair_mean": 7.141304869777537,
+        "mean_difference": -0.7048963026362571,
+        "percent_change": -8.983918295576965,
+        "statistical_tests": {
+          "t_test": {
+            "statistic": 1.233163466996962,
+            "p_value": 0.21753478653423705
+          },
+          "mann_whitney": {
+            "statistic": 26387331.0,
+            "p_value": 0.18775519891059345
+          },
+          "cohens_d": 0.020410086676860704
+        },
+        "significance": "not_significant"
+      },
+      "failure_analysis": {
+        "pre_repair_failure_rate": 0.0686896551724138,
+        "post_repair_failure_rate": 0.06809549647314161,
+        "failure_rate_change": -0.0005941586992721792,
+        "relative_risk": 0.9913500992575838
+      },
+      "anomaly_detection": {
+        "total_outliers": 59,
+        "outlier_rate": 0.03765156349712827,
+        "q1": 1.9517,
+        "q3": 3.82125,
+        "iqr": 1.86955,
+        "lower_bound": -0.852625,
+        "upper_bound": 6.6255749999999995
+      }
+    },
+    "sensor_06": {
+      "sensor_name": "sensor_06",
+      "sensor_number": "06",
+      "data_summary": {
+        "total_samples": 1567,
+        "pre_repair_segments": 7250,
+        "post_repair_segments": 7372,
+        "repair_events": 148
+      },
+      "sensor_statistics": {
+        "mean": 14.728155775366941,
+        "std": 34.087451224933766,
+        "min": 0.0,
+        "max": 400.0,
+        "skewness": 8.536006984445862,
+        "kurtosis": 81.18155008438076
+      },
+      "repair_effectiveness": {
+        "pre_repair_mean": 15.120754537931033,
+        "post_repair_mean": 14.377663836136733,
+        "mean_difference": -0.7430907017942996,
+        "percent_change": -4.914375800031844,
+        "statistical_tests": {
+          "t_test": {
+            "statistic": 1.3171448442074158,
+            "p_value": 0.18781089759849237
+          },
+          "mann_whitney": {
+            "statistic": 26939298.5,
+            "p_value": 0.39778322801989774
+          },
+          "cohens_d": 0.02179969056779948
+        },
+        "significance": "not_significant"
+      },
+      "failure_analysis": {
+        "pre_repair_failure_rate": 0.0686896551724138,
+        "post_repair_failure_rate": 0.06809549647314161,
+        "failure_rate_change": -0.0005941586992721792,
+        "relative_risk": 0.9913500992575838
+      },
+      "anomaly_detection": {
+        "total_outliers": 47,
+        "outlier_rate": 0.029993618379068283,
+        "q1": 7.55115,
+        "q3": 12.7528,
+        "iqr": 5.201650000000001,
+        "lower_bound": -0.25132500000000135,
+        "upper_bound": 20.555275
+      }
+    },
+    "sensor_07": {
+      "sensor_name": "sensor_07",
+      "sensor_number": "07",
+      "data_summary": {
+        "total_samples": 1567,
+        "pre_repair_segments": 7250,
+        "post_repair_segments": 7372,
+        "repair_events": 148
+      },
+      "sensor_statistics": {
+        "mean": 18.41226247606892,
+        "std": 36.03799745235503,
+        "min": 0.0,
+        "max": 400.0,
+        "skewness": 7.387420105327248,
+        "kurtosis": 64.09270019523194
+      },
+      "repair_effectiveness": {
+        "pre_repair_mean": 18.740797655172415,
+        "post_repair_mean": 17.987982854042325,
+        "mean_difference": -0.7528148011300893,
+        "percent_change": -4.016983775086618,
+        "statistical_tests": {
+          "t_test": {
+            "statistic": 1.259911922473742,
+            "p_value": 0.20772139466676154
+          },
+          "mann_whitney": {
+            "statistic": 26759433.5,
+            "p_value": 0.8880275192356146
+          },
+          "cohens_d": 0.020851193395281624
+        },
+        "significance": "not_significant"
+      },
+      "failure_analysis": {
+        "pre_repair_failure_rate": 0.0686896551724138,
+        "post_repair_failure_rate": 0.06809549647314161,
+        "failure_rate_change": -0.0005941586992721792,
+        "relative_risk": 0.9913500992575838
+      },
+      "anomaly_detection": {
+        "total_outliers": 118,
+        "outlier_rate": 0.07530312699425654,
+        "q1": 7.0062,
+        "q3": 17.402050000000003,
+        "iqr": 10.395850000000003,
+        "lower_bound": -8.587575000000005,
+        "upper_bound": 32.99582500000001
+      }
+    },
+    "sensor_08": {
+      "sensor_name": "sensor_08",
+      "sensor_number": "08",
+      "data_summary": {
+        "total_samples": 1567,
+        "pre_repair_segments": 7250,
+        "post_repair_segments": 7372,
+        "repair_events": 148
+      },
+      "sensor_statistics": {
+        "mean": -5618.2721761327375,
+        "std": 626.4309968772155,
+        "min": -7150.25,
+        "max": 0.0,
+        "skewness": 2.3731805617095527,
+        "kurtosis": 15.218117241140657
+      },
+      "repair_effectiveness": {
+        "pre_repair_mean": -5619.6354482758625,
+        "post_repair_mean": -5627.802868963646,
+        "mean_difference": -8.167420687783306,
+        "percent_change": 0.14533719781216625,
+        "statistical_tests": {
+          "t_test": {
+            "statistic": 0.7876188008398545,
+            "p_value": 0.4309325112451059
+          },
+          "mann_whitney": {
+            "statistic": 26782692.0,
+            "p_value": 0.8165868456662742
+          },
+          "cohens_d": 0.013030723562799044
+        },
+        "significance": "not_significant"
+      },
+      "failure_analysis": {
+        "pre_repair_failure_rate": 0.0686896551724138,
+        "post_repair_failure_rate": 0.06809549647314161,
+        "failure_rate_change": -0.0005941586992721792,
+        "relative_risk": 0.9913500992575838
+      },
+      "anomaly_detection": {
+        "total_outliers": 36,
+        "outlier_rate": 0.02297383535417996,
+        "q1": -5932.625,
+        "q3": -5356.625,
+        "iqr": 576.0,
+        "lower_bound": -6796.625,
+        "upper_bound": -4492.625
+      }
+    },
+    "sensor_02": {
+      "sensor_name": "sensor_02",
+      "sensor_number": "02",
+      "data_summary": {
+        "total_samples": 1567,
+        "pre_repair_segments": 7250,
+        "post_repair_segments": 7372,
+        "repair_events": 148
+      },
+      "sensor_statistics": {
+        "mean": -0.009789470325462667,
+        "std": 0.0030626114555129943,
+        "min": -0.0329,
+        "max": 0.0203,
+        "skewness": 0.8315253446745228,
+        "kurtosis": 8.081736694035397
+      },
+      "repair_effectiveness": {
+        "pre_repair_mean": -0.009671255172413793,
+        "post_repair_mean": -0.009778933803581118,
+        "mean_difference": -0.00010767863116732494,
+        "percent_change": 1.113388378733575,
+        "statistical_tests": {
+          "t_test": {
+            "statistic": 2.1201420300041565,
+            "p_value": 0.03401087089101311
+          },
+          "mann_whitney": {
+            "statistic": 27320083.5,
+            "p_value": 0.019396263028026054
+          },
+          "cohens_d": 0.03506794667161278
+        },
+        "significance": "significant"
+      },
+      "failure_analysis": {
+        "pre_repair_failure_rate": 0.0686896551724138,
+        "post_repair_failure_rate": 0.06809549647314161,
+        "failure_rate_change": -0.0005941586992721792,
+        "relative_risk": 0.9913500992575838
+      },
+      "anomaly_detection": {
+        "total_outliers": 28,
+        "outlier_rate": 0.017868538608806637,
+        "q1": -0.0118,
+        "q3": -0.0082,
+        "iqr": 0.003599999999999999,
+        "lower_bound": -0.0172,
+        "upper_bound": -0.002800000000000002
+      }
+    },
+    "sensor_14": {
+      "sensor_name": "sensor_14",
+      "sensor_number": "14",
+      "data_summary": {
+        "total_samples": 1567,
+        "pre_repair_segments": 7250,
+        "post_repair_segments": 7372,
+        "repair_events": 148
+      },
+      "sensor_statistics": {
+        "mean": 0.06379042756860243,
+        "std": 0.06418504576520083,
+        "min": 0.0,
+        "max": 0.5264,
+        "skewness": 5.748226552385165,
+        "kurtosis": 35.42812147790907
+      },
+      "repair_effectiveness": {
+        "pre_repair_mean": 0.06458953103448276,
+        "post_repair_mean": 0.06304488605534454,
+        "mean_difference": -0.0015446449791382127,
+        "percent_change": -2.391478857949232,
+        "statistical_tests": {
+          "t_test": {
+            "statistic": 1.4599860592404774,
+            "p_value": 0.1443155775735807
+          },
+          "mann_whitney": {
+            "statistic": 26852940.5,
+            "p_value": 0.61201357908608
+          },
+          "cohens_d": 0.02416388197899959
+        },
+        "significance": "not_significant"
+      },
+      "failure_analysis": {
+        "pre_repair_failure_rate": 0.0686896551724138,
+        "post_repair_failure_rate": 0.06809549647314161,
+        "failure_rate_change": -0.0005941586992721792,
+        "relative_risk": 0.9913500992575838
+      },
+      "anomaly_detection": {
+        "total_outliers": 46,
+        "outlier_rate": 0.029355456285896617,
+        "q1": 0.0407,
+        "q3": 0.0692,
+        "iqr": 0.028499999999999998,
+        "lower_bound": -0.0020499999999999963,
+        "upper_bound": 0.11195
+      }
+    }
+  },
+  "summary_statistics": {
+    "p_values": [
+      0.007924280973715229,
+      0.16989004739574812,
+      0.16706836295926697,
+      0.2103890101393952,
+      0.21753478653423705,
+      0.18781089759849237,
+      0.20772139466676154,
+      0.4309325112451059,
+      0.03401087089101311,
+      0.1443155775735807
+    ],
+    "effect_sizes": [
+      0.04393012165822323,
+      0.022710575509079085,
+      0.02286085202687442,
+      0.020730763938857023,
+      0.020410086676860704,
+      0.02179969056779948,
+      0.020851193395281624,
+      0.013030723562799044,
+      0.03506794667161278,
+      0.02416388197899959
+    ],
+    "mean_differences": [
+      0.15145952364397886,
+      -6.450968288899276,
+      -13.177485284487489,
+      -0.7120482956087333,
+      -0.7048963026362571,
+      -0.7430907017942996,
+      -0.7528148011300893,
+      -8.167420687783306,
+      -0.00010767863116732494,
+      -0.0015446449791382127
+    ],
+    "failure_rate_changes": [
+      -0.059415869927217924,
+      -0.059415869927217924,
+      -0.059415869927217924,
+      -0.059415869927217924,
+      -0.059415869927217924,
+      -0.059415869927217924,
+      -0.059415869927217924,
+      -0.059415869927217924,
+      -0.059415869927217924,
+      -0.059415869927217924
+    ],
+    "outlier_rates": [
+      0.3828972559029994,
+      4.6585832801531595,
+      4.594767070835992,
+      4.0842373962986604,
+      3.765156349712827,
+      2.9993618379068283,
+      7.530312699425654,
+      2.297383535417996,
+      1.7868538608806637,
+      2.935545628589662
+    ],
+    "significance_status": [
+      "significant",
+      "not_significant",
+      "not_significant",
+      "not_significant",
+      "not_significant",
+      "not_significant",
+      "not_significant",
+      "not_significant",
+      "significant",
+      "not_significant"
+    ]
+  },
+  "recommendations": {
+    "high_priority_sensors": [
+      "10",
+      "02"
+    ],
+    "medium_priority_sensors": [],
+    "low_priority_sensors": [
+      "10",
+      "17",
+      "19",
+      "09",
+      "11",
+      "06",
+      "07",
+      "08",
+      "02",
+      "14"
+    ]
+  }
+}
