@@ -219,7 +219,7 @@ for sensor in selected_sensors:
    - Statistical significance in 9/10 sensors
    - Comprehensive survival and hazard curve visualization
 
-### Recent Achievements (v0.3)
+### Recent Achievements (v1.0.0)
 - ✅ **Multi-Domain Validation**: Aerospace (NASA CMAPSS) + Manufacturing (SECOM)
 - ✅ **Sensor Optimization**: Automated K-means clustering + PCA for 590→10 sensor reduction
 - ✅ **Individual Analysis**: Repair-aware survival analysis for each optimized sensor
@@ -255,14 +255,6 @@ MIT License - see [LICENSE](LICENSE) file for details.
 - **NASA CMAPSS**: Turbofan engine degradation simulation dataset
 - **SECOM**: Semiconductor manufacturing quality dataset (UCI ML Repository)
 - **J-STAGE**: Japanese academic database for chemical plant maintenance data
-
-## � Performance Summary
-
-| Dataset | Domain | Records | Sensors | C-index | Key Achievement |
-|---------|--------|---------|---------|---------|----------------|
-| **NASA CMAPSS** | Aerospace | 58,286 | Multi-sensor | 0.848 | Large-scale validation |
-| **SECOM** | Manufacturing | 1,567 | 590→10 | 0.817-0.957 | Sensor optimization |
-| **J-STAGE** | Chemical Plant | TBD | Variable | TBD | Target application |
 
 ---
 
