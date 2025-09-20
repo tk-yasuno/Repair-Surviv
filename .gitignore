@@ -1,0 +1,83 @@
+# .gitignore for Repair-Surviv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*-checkpoint.ipynb
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Output files (keep structure, ignore content)
+output/figures/*
+!output/figures/.gitkeep
+output/models/*
+!output/models/.gitkeep
+
+# Large data files
+data/raw/*.csv
+data/processed/*.pkl
+*.hdf5
+*.h5
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+
+# J-STAGE data (sensitive)
+data/raw/chemical_plant_*.csv
+data/raw/jstage_*.csv
