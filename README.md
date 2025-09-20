@@ -1,6 +1,6 @@
-# 🔧 Repair-Surviv
+## 🔧 Repair-Surviv
 
-**Repair-Aware Survival Analysis for Industrial Maintenance Systems**
+# Repair-Aware Survival Analysis for Industrial Maintenance Systems
 
 [![Python](https://img.shields.io/badge/Python-3.12+-blue.svg)](https://python.org)
 [![scikit-survival](https://img.shields.io/badge/scikit--survival-0.25.0-green.svg)](https://scikit-survival.readthedocs.io)
